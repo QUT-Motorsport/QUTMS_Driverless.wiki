@@ -7,3 +7,6 @@ https://www.stereolabs.com/docs/docker/install-guide-jetson/
 https://github.com/stereolabs/zed-docker
 
 https://www.stereolabs.com/docs/ros2/
+
+https://www.stereolabs.com/docs/docker/building-arm-container-on-x86/
+ - https://github.com/multiarch/qemu-user-static
