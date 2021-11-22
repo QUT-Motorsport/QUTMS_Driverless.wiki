@@ -1,11 +1,10 @@
 # How to use the GitHub Repository
 
 Clone/download this repository (QUTMS_Driverless) into a folder in Windows using any method of choice.
-Recommended: GitKraken - has Jira support for branches and commits linked to issues.
+Recommended: GitKraken
 
 > <https://www.gitkraken.com/download>
 
-For Jira integration, you must have a GitKraken pro account (accessible though a GitHub student pro account).
 
 
 ## Repo Branches
